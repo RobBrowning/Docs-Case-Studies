@@ -123,7 +123,7 @@ can't quietly rewrite its own instructions is the behaviour I want.
 - **No tasks have been worked yet.** Day one had an empty inbox, so nothing here measures how well
   either assistant does the work, only how the setup behaves.
 - **Credit savings are counted in calls, not cost.** I haven't measured usage before and after.
-- **Hark's side is described from its standing brief**, not from logged runs. [CONFIRM: Hark run log]
+- **Hark's side is described from its standing brief**, not from logged runs.
 
 ## Next steps
 
